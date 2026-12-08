@@ -26,8 +26,10 @@
 
 html {
   scroll-behavior: smooth;
+  width: 100%;
   max-width: 100%;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -35,8 +37,10 @@ body {
   background: var(--cream);
   color: var(--ink);
   line-height: 1.65;
+  width: 100%;
   max-width: 100%;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4, .serif {
@@ -1340,12 +1344,38 @@ section {
 /* Android & Small Mobile Optimization */
 @media (max-width: 600px) {
   .announcement-bar {
-    font-size: 0.74rem;
-    padding: 0.45rem 0.75rem;
+    font-size: 0.72rem;
+    padding: 0.45rem 0.6rem;
+  }
+
+  .nav-wrap {
+    gap: 0.45rem;
+    padding: 0.6rem 0;
+  }
+
+  .brand-link {
+    gap: 0.45rem;
+    min-width: 0;
+  }
+
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+  }
+
+  .brand-text strong {
+    font-size: 1.05rem;
+    letter-spacing: 0.08em;
   }
 
   .brand-text span {
     display: none;
+  }
+
+  .nav-actions {
+    gap: 0.32rem;
+    flex-shrink: 0;
   }
 
   .nav-btn-label {
@@ -1353,8 +1383,16 @@ section {
   }
 
   .icon-btn {
-    min-height: 40px;
-    padding: 0.45rem 0.7rem;
+    min-height: 36px;
+    padding: 0.35rem 0.55rem;
+    font-size: 0.8rem;
+  }
+
+  .mobile-menu-btn {
+    min-width: 36px;
+    min-height: 36px;
+    padding: 0.2rem;
+    font-size: 1.25rem;
   }
 
   .hero {
