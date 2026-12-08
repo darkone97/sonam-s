@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHWETANIL — The Purity of Ayurveda | Pure Ayurvedic Hair Oil</title>
+  <meta name="description" content="SHWETANIL (श्वेतानिल) Ayurvedic Hair Oil crafted with Indian Gooseberry (आंवला), Spikenard Root (बालछड़), Soap Pod (शिकाकाई), False Daisy (भृंगराज) & Mustard Oil (सरसों का तेल). Pure nourishment for stronger, shinier hair. ₹300 for 100ml." />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preload" as="image" href="assets/bottle.jpg" />
+  <link rel="preload" as="image" href="assets/hero-botanical.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    ✨ SHWETANIL • The Purity of Ayurveda • 100ml Glass Bottle at ₹300 • Easy UPI &amp; WhatsApp Ordering
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand-link">
+        <img src="assets/logo.jpg" alt="SHWETANIL Logo" class="brand-logo" />
+        <div class="brand-text">
+          <strong>SHWETANIL</strong>
+          <span>The Purity of Ayurveda</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop &amp; Pricing</a>
+        <a href="#about">About</a>
+        <a href="#lab-report">Lab Report</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openSearchBtn" aria-label="Search">🔍 Search</button>
+        <button class="icon-btn" id="openAccountBtn" aria-label="Account">👤 <span id="accountBtnLabel">Login</span></button>
+        <button class="icon-btn" id="openCartBtn" aria-label="Cart">
+          🛍️ Cart <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">🌿 100% Pure Botanical Hair Elixir</div>
+        <h1>Nourish Your Crown with <span>The Purity of Ayurveda</span></h1>
+        <p class="hero-lead">
+          Crafted especially for girls &amp; women who deserve strong, glossy, hair-fall-free hair.
+          Slow-infused with <strong>Indian Gooseberry (आंवला), Spikenard Root (बालछड़), Soap Pod (शिकाकाई), False Daisy (भृंगराज) &amp; Mustard Oil (सरसों का तेल)</strong>—zero mineral oil, zero shortcuts.
+        </p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-gold">Shop 100ml Bottle — ₹300</a>
+          <a href="#about" class="btn btn-outline-gold btn-hero-secondary">Explore Ingredients</a>
+        </div>
+        <div class="hero-trust">
+          <span>✔ 5 Pure Ayurvedic Herbs</span>
+          <span>✔ NABL Lab Tested</span>
+          <span>✔ UPI &amp; Cash on Delivery</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-img-wrap">
+          <img src="assets/bottle.jpg" alt="SHWETANIL 100ml Pure Ayurvedic Hair Oil" />
+          <span class="hero-card-pill">✨ Bestseller • 100 ml</span>
+        </div>
+        <div class="hero-card-highlights">
+          <span>Indian Gooseberry (आंवला)</span>
+          <span>Spikenard Root (बालछड़)</span>
+          <span>Soap Pod (शिकाकाई)</span>
+          <span>False Daisy (भृंगराज)</span>
+          <span>Mustard Oil (सरसों का तेल)</span>
+        </div>
+        <div class="hero-card-meta">
+          <div>
+            <small class="hero-card-sub">Signature 100 ml</small>
+            <h3 class="hero-card-title">SHWETANIL Hair Oil</h3>
+          </div>
+          <div class="hero-card-buy">
+            <div class="hero-card-price">₹300 <span class="hero-card-mrp">₹350</span></div>
+            <button class="btn btn-gold btn-sm" onclick="addToCart('shwetanil-100ml')">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop & Pricing Section -->
+  <section id="shop">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">🛍️ Shop &amp; Pricing</div>
+        <h2>Choose Your Hair Care Ritual</h2>
+        <p>Pure small-batch Ayurvedic hair oil starting at ₹300 per 100ml bottle. Pay effortlessly via UPI or order on WhatsApp.</p>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <img src="assets/hero-botanical.jpg" alt="SHWETANIL Ayurvedic Botanical Ingredients" />
+      </div>
+      <div>
+        <div class="eyebrow">🌸 Our Story</div>
+        <h2 style="font-size: clamp(2rem, 3.4vw, 2.9rem); color: var(--navy); margin-bottom: 1rem;">
+          Crafted with Love, Rooted in Tradition
+        </h2>
+        <p style="color: var(--muted); margin-bottom: 1rem;">
+          Founded by <strong>Sonam (सोनम)</strong>, <strong>SHWETANIL (श्वेतानिल)</strong> was born from a simple belief: girls and women shouldn’t have to choose between modern elegance and honest, chemical-free hair care.
+        </p>
+        <p style="color: var(--muted);">
+          Instead of diluted mineral oils and synthetic perfumes, every bottle of SHWETANIL is slow-infused with whole <strong>Indian Gooseberry (आंवला), Spikenard Root (बालछड़), Soap Pod (शिकाकाई), and False Daisy (भृंगराज)</strong> in pure <strong>Mustard Oil (सरसों का तेल)</strong>—delivering deep root nourishment, reduced hair fall, and natural shine.
+        </p>
+
+        <div class="about-pillars">
+          <div class="pillar-box">
+            <strong>0% Mineral Oil</strong>
+            <span style="font-size: 0.86rem; color: var(--muted);">Pure Mustard Oil (सरसों का तेल) base, never petroleum byproducts.</span>
+          </div>
+          <div class="pillar-box">
+            <strong>For All Hair Types</strong>
+            <span style="font-size: 0.86rem; color: var(--muted);">Gentle &amp; effective for straight, wavy, and curly hair.</span>
+          </div>
+          <div class="pillar-box">
+            <strong>Slow Herbal Infusion</strong>
+            <span style="font-size: 0.86rem; color: var(--muted);">Preserves delicate plant actives &amp; nutrients.</span>
+          </div>
+          <div class="pillar-box">
+            <strong>Honest Pricing</strong>
+            <span style="font-size: 0.86rem; color: var(--muted);">Accessible luxury at ₹300 per 100ml bottle.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lab Report Section (Reserved Placeholder) -->
+  <section id="lab-report">
+    <div class="container">
+      <div class="lab-card" id="labReportCard">
+        <!-- Populated dynamically from data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" style="background: var(--cream-2);">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">📖 Hair Care Journal</div>
+        <h2>Ayurvedic Rituals &amp; Tips</h2>
+        <p>Practical guides for stronger roots, less hair fall, and healthier hair every week.</p>
+      </div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">💌 Get in Touch</div>
+        <h2>Questions, Bulk Orders &amp; Hair Advice</h2>
+        <p>Reach out directly to Sonam for personalized hair-care tips, order tracking, or gifting inquiries.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>Connect with SHWETANIL</h3>
+          <p style="color: rgba(255,255,255,0.78); font-size: 0.94rem;">
+            We reply quickly on WhatsApp and Instagram DMs.
+          </p>
+          <div class="contact-detail">
+            <div>
+              <small style="color: var(--gold-light); display: block;">Founder &amp; Care Support</small>
+              <strong>Sonam</strong>
+            </div>
+            <a href="tel:+918273487671">
+              <small style="color: var(--gold-light); display: block;">Phone / WhatsApp</small>
+              <strong>+91 82734 87671</strong>
+            </a>
+            <a href="https://www.instagram.com/shwetanil_products?hvrq=MWYxeDZpdGtnczJsZw==" target="_blank" rel="noopener">
+              <small style="color: var(--gold-light); display: block;">Instagram</small>
+              <strong>@shwetanil_products ↗</strong>
+            </a>
+          </div>
+          <a href="https://wa.me/918273487671?text=Hi%20Sonam%2C%20I%20want%20to%20know%20more%20about%20SHWETANIL%20Hair%20Oil!" target="_blank" rel="noopener" class="btn btn-gold" style="width: 100%;">
+            💬 Chat on WhatsApp
+          </a>
+        </div>
+
+        <form class="form-card" id="contactForm">
+          <h3 style="font-size: 1.7rem; color: var(--navy); margin-bottom: 1rem;">Send a Message</h3>
+          <div class="form-group">
+            <label for="cName">Your Name</label>
+            <input type="text" id="cName" required placeholder="e.g. Ananya Sharma" />
+          </div>
+          <div class="form-group">
+            <label for="cPhone">Phone / Email</label>
+            <input type="text" id="cPhone" required placeholder="+91 98XXXXXXXX or email" />
+          </div>
+          <div class="form-group">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" rows="4" required placeholder="Ask about hair type, order status, or bulk packs..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-navy" style="width: 100%;">Send Message</button>
+          <p id="contactStatus" style="margin-top: 0.75rem; font-size: 0.86rem; color: var(--muted);"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-link" style="margin-bottom: 0.85rem;">
+            <img src="assets/logo.jpg" alt="SHWETANIL" class="brand-logo" />
+            <div class="brand-text">
+              <strong>SHWETANIL</strong>
+              <span>The Purity of Ayurveda</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; max-width: 340px;">
+            Pure Ayurvedic hair oil infused with Indian Gooseberry (आंवला), Spikenard Root (बालछड़), Soap Pod (शिकाकाई), False Daisy (भृंगराज) &amp; Mustard Oil (सरसों का तेल). Crafted by Sonam (सोनम).
+          </p>
+        </div>
+        <div>
+          <h4 style="color: var(--gold-light); font-size: 1.15rem; margin-bottom: 0.75rem;">Quick Links</h4>
+          <div style="display: grid; gap: 0.4rem; font-size: 0.88rem;">
+            <a href="#shop">Shop Hair Oil (₹300)</a>
+            <a href="#about">Our Story &amp; Herbs</a>
+            <a href="#lab-report">Lab Report</a>
+            <a href="#blog">Hair Care Blog</a>
+          </div>
+        </div>
+        <div>
+          <h4 style="color: var(--gold-light); font-size: 1.15rem; margin-bottom: 0.75rem;">Orders &amp; Care</h4>
+          <p style="font-size: 0.88rem;">WhatsApp: +91 82734 87671</p>
+          <p style="font-size: 0.88rem;">UPI: notiyalmanisha738@okaxis</p>
+          <p style="font-size: 0.88rem;">Instagram: @shwetanil_products</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SHWETANIL. All rights reserved.</span>
+        <span>The Purity of Ayurveda</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <h3 style="font-size: 1.4rem;">Your Shopping Bag</h3>
+      <button onclick="closeAllOverlays()" style="color: #fff; font-size: 1.3rem;">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 1.05rem; margin-bottom: 0.9rem;">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-gold" style="width: 100%;" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal (Online UPI or Cash on Delivery) -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal-head">
+      <h3 style="font-size: 1.4rem;">Complete Your Order</h3>
+      <button onclick="closeAllOverlays()" style="color: #fff; font-size: 1.3rem;">✕</button>
+    </div>
+    <div class="modal-body">
+      <form id="checkoutForm">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="ordName" required placeholder="Your full name" />
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp Number</label>
+          <input type="tel" id="ordPhone" required placeholder="+91 98XXXXXXXX" />
+        </div>
+        <div class="form-group">
+          <label>Delivery Address &amp; Pincode</label>
+          <textarea id="ordAddress" rows="2" required placeholder="House/Flat, Street, City, State, Pincode"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Choose Payment Method</label>
+          <div class="pay-methods">
+            <label class="pay-choice active" id="payChoiceOnline">
+              <input type="radio" name="payMethod" value="online" checked />
+              <div>
+                <strong>📱 Online (UPI / QR)</strong>
+                <small>Pay instantly via GPay, PhonePe, Paytm</small>
+              </div>
+            </label>
+            <label class="pay-choice" id="payChoiceCod">
+              <input type="radio" name="payMethod" value="cod" />
+              <div>
+                <strong>💵 Cash on Delivery</strong>
+                <small>Pay in cash when your order arrives</small>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div id="upiPaymentFields">
+          <div class="upi-box">
+            <p style="font-weight: 700; color: var(--navy); margin-bottom: 0.5rem;">
+              Amount to Pay: <span id="checkoutAmount" style="color: var(--gold-dark); font-size: 1.25rem;">₹300</span>
+            </p>
+            <img src="assets/upi-qr.jpg" alt="UPI QR Code - Manisha Notiyal" />
+            <p style="font-size: 0.86rem; color: var(--muted);">
+              Pay to <strong>Manisha Notiyal</strong> (Punjab National Bank 3956)<br />
+              UPI ID: <strong id="upiIdText">notiyalmanisha738@okaxis</strong>
+              <button type="button" onclick="copyUpiId()" class="btn btn-navy btn-sm" style="margin-left: 0.4rem; padding: 0.2rem 0.65rem;">Copy</button>
+            </p>
+            <div style="margin-top: 0.75rem;">
+              <a id="upiDeepLink" href="#" class="btn btn-outline-gold btn-sm" style="color: var(--navy); border-color: var(--navy);">
+                📱 Open UPI App Directly
+              </a>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>UPI Transaction / UTR Reference (optional)</label>
+            <input type="text" id="ordUtr" placeholder="e.g. 4321XXXXXXXX" />
+          </div>
+        </div>
+
+        <div id="codNotice" class="upi-box" style="display: none;">
+          <p style="font-weight: 700; color: var(--navy); margin-bottom: 0.35rem;">
+            Cash on Delivery Total: <span id="codAmount" style="color: var(--gold-dark); font-size: 1.2rem;">₹300</span>
+          </p>
+          <p style="font-size: 0.88rem; color: var(--muted);">
+            No advance payment needed. Pay in cash when your SHWETANIL parcel is delivered.
+          </p>
+        </div>
+
+        <button type="submit" class="btn btn-gold" style="width: 100%;">
+          ✔ Confirm Order &amp; Send on WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal" id="searchModal">
+    <div class="modal-head">
+      <h3 style="font-size: 1.4rem;">Search SHWETANIL</h3>
+      <button onclick="closeAllOverlays()" style="color: #fff; font-size: 1.3rem;">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <input type="search" id="searchInput" placeholder="Search products, ingredients (Awla, Bhringraj...), or blog posts..." autofocus />
+      </div>
+      <div id="searchResults" style="display: grid; gap: 0.75rem;"></div>
+    </div>
+  </div>
+
+  <!-- Blog Reader Modal -->
+  <div class="modal" id="blogModal">
+    <div class="modal-head">
+      <h3 id="blogModalTitle" style="font-size: 1.4rem;">Article</h3>
+      <button onclick="closeAllOverlays()" style="color: #fff; font-size: 1.3rem;">✕</button>
+    </div>
+    <div class="modal-body" id="blogModalBody"></div>
+  </div>
+
+  <!-- Login / Customer Dashboard & CMS Modal -->
+  <div class="modal" id="accountModal">
+    <div class="modal-head">
+      <h3 style="font-size: 1.4rem;">Customer Account &amp; CMS</h3>
+      <button onclick="closeAllOverlays()" style="color: #fff; font-size: 1.3rem;">✕</button>
+    </div>
+    <div class="modal-body" id="accountModalBody"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
