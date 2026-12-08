@@ -57,6 +57,8 @@ button {
   cursor: pointer;
   border: none;
   background: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 /* Opening Intro Video Splash */
@@ -1303,5 +1305,89 @@ section {
 
   .mobile-menu-btn {
     display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    padding: 0.65rem 0.25rem;
+    font-size: 1rem;
+  }
+}
+
+/* Android & Small Mobile Optimization */
+@media (max-width: 600px) {
+  .announcement-bar {
+    font-size: 0.74rem;
+    padding: 0.45rem 0.75rem;
+  }
+
+  .brand-text span {
+    display: none;
+  }
+
+  .nav-btn-label {
+    display: none;
+  }
+
+  .icon-btn {
+    min-height: 40px;
+    padding: 0.45rem 0.7rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 2.5rem 0 3rem;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+  }
+
+  .hero-card img {
+    height: 240px;
+  }
+
+  section {
+    padding: 3.5rem 0;
+  }
+
+  .about-visual img {
+    height: 270px;
+  }
+
+  .about-pillars,
+  .pay-methods {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-card {
+    padding: 1.4rem;
+  }
+
+  .lab-item {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .drawer {
+    height: 100dvh;
+  }
+
+  .modal {
+    width: 95%;
+    max-height: 90dvh;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    font-size: 16px;
   }
 }

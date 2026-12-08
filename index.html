@@ -2,10 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1d36" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <title>SHWETANIL — The Purity of Ayurveda | Pure Ayurvedic Hair Oil</title>
   <meta name="description" content="SHWETANIL (श्वेतानिल) Ayurvedic Hair Oil crafted with Indian Gooseberry (आंवला), Spikenard Root (बालछड़), Soap Pod (शिकाकाई), False Daisy (भृंगराज) & Mustard Oil (सरसों का तेल). Pure nourishment for stronger, shinier hair. ₹300 for 100ml." />
   <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/logo.jpg" />
   <link rel="preload" as="image" href="assets/bottle.jpg" />
   <link rel="preload" as="image" href="assets/hero-botanical.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -41,10 +44,10 @@
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" id="openSearchBtn" aria-label="Search">🔍 Search</button>
-        <button class="icon-btn" id="openAccountBtn" aria-label="Account">👤 <span id="accountBtnLabel">Login</span></button>
+        <button class="icon-btn" id="openSearchBtn" aria-label="Search">🔍 <span class="nav-btn-label">Search</span></button>
+        <button class="icon-btn" id="openAccountBtn" aria-label="Account">👤 <span class="nav-btn-label" id="accountBtnLabel">Login</span></button>
         <button class="icon-btn" id="openCartBtn" aria-label="Cart">
-          🛍️ Cart <span class="cart-badge" id="cartCount">0</span>
+          🛍️ <span class="nav-btn-label">Cart</span> <span class="cart-badge" id="cartCount">0</span>
         </button>
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
       </div>
