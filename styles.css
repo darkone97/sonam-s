@@ -26,6 +26,8 @@
 
 html {
   scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 body {
@@ -33,6 +35,7 @@ body {
   background: var(--cream);
   color: var(--ink);
   line-height: 1.65;
+  max-width: 100%;
   overflow-x: hidden;
 }
 
@@ -733,7 +736,7 @@ section {
 /* Products / Shop */
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 1.8rem;
 }
 
@@ -955,7 +958,7 @@ section {
 /* Blog Section */
 .blog-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 1.6rem;
 }
 
@@ -1106,19 +1109,22 @@ section {
 .drawer {
   position: fixed;
   top: 0;
-  right: -440px;
-  width: min(420px, 100%);
-  height: 100vh;
+  right: 0;
+  width: min(420px, 100vw);
+  height: 100dvh;
   background: var(--white);
   z-index: 130;
   display: flex;
   flex-direction: column;
   box-shadow: -12px 0 40px rgba(0, 0, 0, 0.25);
-  transition: right var(--transition);
+  transform: translateX(105%);
+  visibility: hidden;
+  transition: transform var(--transition), visibility var(--transition);
 }
 
 .drawer.open {
-  right: 0;
+  transform: translateX(0);
+  visibility: visible;
 }
 
 .drawer-head,
@@ -1277,6 +1283,20 @@ section {
 }
 
 /* Responsive */
+.hero-grid > *,
+.about-grid > *,
+.lab-card > *,
+.contact-grid > *,
+.footer-grid > * {
+  min-width: 0;
+}
+
+.contact-detail,
+.lab-item,
+.footer-grid {
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 960px) {
   .hero-grid,
   .alchemy-layout,
@@ -1284,7 +1304,7 @@ section {
   .lab-card,
   .contact-grid,
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .nav-links {
